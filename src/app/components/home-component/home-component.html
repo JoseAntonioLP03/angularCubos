@@ -1,0 +1,18 @@
+<div class="container py-4">
+  <h1 class="mb-4">Home Component</h1>
+
+  <div class="row g-4">
+    @for (cubo of cubos; track cubo) {
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">{{ cubo.nombre }}</h3>
+          <p class="card-text mb-1"><strong>Marca:</strong> {{ cubo.marca }}</p>
+          <p class="card-text"><strong>Precio:</strong> {{ cubo.precio }} €</p>
+          <img [src]="cubo.imagen" class="card-img-top mt-2" alt="{{ cubo.nombre }}" />
+        </div>
+      </div>
+    </div>
+    }
+  </div>
+</div>

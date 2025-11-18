@@ -1,0 +1,18 @@
+<div class="container py-4">
+  <h1 class="mb-4">Compras Component</h1>
+
+  <div class="row g-4">
+    @for (compra of compras; track compra) {
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body">
+          <h3 class="card-title">IdCubo:{{ compra.idCubo }}</h3>
+          <p class="card-text mb-1"><strong>IdPedido:</strong> {{ compra.idPedido }}</p>
+          <p class="card-text"><strong>IdUsuario:</strong> {{ compra.idUsuario }}</p>
+          <p class="card-text"><strong>Fecha Pedido:</strong> {{ compra.fechaPedido }}</p>
+        </div>
+      </div>
+    </div>
+    }
+  </div>
+</div>

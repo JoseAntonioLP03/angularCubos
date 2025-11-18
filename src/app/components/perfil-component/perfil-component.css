@@ -1,0 +1,128 @@
+/* ==========================
+   🌌 FONDO DEL PERFIL
+   ========================== */
+.perfil-bg {
+  background: linear-gradient(145deg, #7a7a7a 0%, #9e9e9e 50%, #858585 100%);
+  background-size: cover;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==========================
+   🌆 CONTENEDOR PRINCIPAL
+   ========================== */
+.empleado-container {
+  background: rgba(30, 30, 30, 0.95); /* ligeramente translúcido para diferenciar del fondo */
+  border: 1px solid #2c2c2c;
+  border-radius: 14px;
+  padding: 3rem 2.5rem;
+  box-shadow: 0 6px 25px rgba(231, 76, 60, 0.3); /* halo sutil rojo */
+  color: #f0f0f0;
+  max-width: 720px;
+  width: 100%;
+  transition: all 0.3s ease-in-out;
+}
+
+.empleado-container:hover {
+  box-shadow: 0 0 30px rgba(60, 168, 231, 0.5);
+}
+
+/* ==========================
+   🧾 TÍTULO
+   ========================== */
+.empleado-title {
+  color: #4ab7ff; /* rojo acento más vivo para el perfil */
+  text-shadow: 0 0 8px rgba(60, 148, 231, 0.3);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ==========================
+   📋 LISTA DE DETALLES
+   ========================== */
+.empleado-lista {
+  background-color: #111111;
+  border-radius: 10px;
+  padding: 1.5rem;
+  max-width: 500px;
+  box-shadow: inset 0 0 12px rgba(255, 255, 255, 0.05);
+}
+
+.empleado-lista li {
+  background-color: #1c1c1c;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.6rem;
+  color: #e0e0e0;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.empleado-lista li:hover {
+  background-color: rgba(231, 76, 60, 0.2);
+  transform: scale(1.02);
+}
+
+.empleado-lista strong {
+  color: #3cb1e7;
+  margin-right: 0.5rem;
+}
+
+/* ==========================
+   🚀 BOTONES
+   ========================== */
+.empleado-btn {
+  font-weight: 600;
+  border-radius: 8px;
+  padding: 0.6rem 1.4rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-danger.empleado-btn {
+  background-color: #3c94e7;
+  border: none;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(60, 177, 231, 0.3);
+}
+
+.btn-danger.empleado-btn:hover {
+  background-color: #4adbff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(60, 134, 231, 0.5);
+}
+
+.btn-outline-light.empleado-btn {
+  border: 1px solid #f5f5f5;
+  color: #f5f5f5;
+  background: transparent;
+}
+
+.btn-outline-light.empleado-btn:hover {
+  background-color: #f5f5f5;
+  color: #1a1a1a;
+  transform: translateY(-2px);
+}
+
+/* ==========================
+   📱 RESPONSIVE
+   ========================== */
+@media (max-width: 768px) {
+  .empleado-container {
+    padding: 2rem 1.5rem;
+  }
+
+  .empleado-title {
+    font-size: 1.8rem;
+  }
+
+  .empleado-lista {
+    padding: 1rem;
+  }
+
+  .empleado-buttons {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+}

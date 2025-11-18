@@ -1,0 +1,40 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-gradient-dark shadow-sm">
+  <div class="container-fluid">
+    <!-- Marca / Título -->
+    <a class="navbar-brand fw-bold text-primary" [routerLink]="['/']"> Tienda Cubos </a>
+
+    <!-- Enlaces -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-center">
+        <li class="nav-item mx-2 fw-bold text-primary">
+          <a class="nav-link" [routerLink]="['/']">🏠 Home</a>
+        </li>
+        <li class="nav-item dropdown mx-2 fw-bold text-primary">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            🏷️ Marcas
+          </a>
+
+          <ul class="dropdown-menu">
+            @for (marca of marcas; track marca) {
+            <li>
+              <a class="dropdown-item" [routerLink]="['/marca/' + marca]">{{ marca }}</a>
+            </li>
+            }
+          </ul>
+        </li>
+        <li class="nav-item mx-2 fw-bold text-primary">
+          <a class="nav-link" [routerLink]="['/compras']">🛒 Compras</a>
+        </li>
+        <li class="nav-item mx-2 fw-bold text-primary">
+          <a class="nav-link" [routerLink]="['/perfil']">👤 Perfil</a>
+        </li>
+        <li class="nav-item mx-2 fw-bold text-primary">
+          <a class="nav-link" [routerLink]="['/login']">🔐 Login</a>
+        </li>
+        <li class="nav-item mx-2 fw-bold text-primary">
+          <a class="nav-link" (click)="cerrarSesion()">❌ Cerrrar Sesión</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>

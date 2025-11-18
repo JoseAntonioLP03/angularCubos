@@ -1,0 +1,20 @@
+<div class="d-flex justify-content-center align-items-center vh-100 perfil-bg">
+  <div class="empleado-container w-75 text-center">
+    <h1 class="empleado-title mb-4">Perfil del Usuario</h1>
+    <ul class="empleado-lista list-unstyled text-start mx-auto">
+      <li>
+        <strong>ID:</strong> <span>{{ usuario.idUsuario }}</span>
+      </li>
+      <li>
+        <strong>Apellido:</strong> <span>{{ usuario.nombre }}</span>
+      </li>
+      <li>
+        <strong>Oficio:</strong> <span>{{ usuario.email }}</span>
+      </li>
+    </ul>
+
+    <div class="empleado-buttons d-flex justify-content-center gap-3 mt-4">
+      <a class="btn btn-outline-light empleado-btn" [routerLink]="['/']"> 🏠 Volver al Home </a>
+    </div>
+  </div>
+</div>
