@@ -64,9 +64,10 @@ export default class ServiceCubos{
         let url = environment.apiCubos + request;
         //CREAMOS LA CABECERA DE LA PETICION
         let header = new HttpHeaders();
+        let x = {}
         //INDICAMOS EL TIPO DE OBJETO A ENVIAR EN DATA
         header = header.set("Authorization","bearer "+sessionStorage.getItem("token"));
-        return this._http.post(url,{headers:header});
+        return this._http.post(url,x,{headers:header});
     }
 
     cerrarSesion():void{
